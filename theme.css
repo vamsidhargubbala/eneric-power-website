@@ -761,12 +761,6 @@ body.dark-theme .journey { background: #062b36; color: #eff8f3; }.dark-theme .jo
 
 /* Gallery */
 .gallery { padding: 110px 5.5vw 96px; overflow: hidden; background: #073044; color: #f5fbf8; }
-.kurnool-project { padding: 85px 9vw; background: linear-gradient(90deg,rgba(4,35,41,.97),rgba(4,55,55,.88)), url('assets/images/green-energy-web.jpg') center/cover; color: #f5fbf8; }
-.kurnool-content { max-width: 940px; margin: auto; }
-.kurnool-content h2 { font-size: clamp(32px,4vw,54px); }
-.kurnool-content > p:not(.eyebrow) { max-width: 820px; color: #d6e9e2; line-height: 1.7; }
-.kurnool-facts { display: flex; flex-wrap: wrap; gap: 18px 42px; margin-top: 28px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.25); }
-.kurnool-facts span { color: #d6e9e2; font-size: 12px; }.kurnool-facts b { display: block; color: #b8ec80; font-size: 18px; }
 .gallery-heading { display: grid; grid-template-columns: 1fr minmax(260px, 360px); gap: 70px; align-items: end; max-width: 1240px; margin: 0 auto 42px; }
 .gallery-heading h2 { font-size: clamp(38px, 4vw, 60px); }.gallery-heading h2 em { color: #8ce1ff; }.gallery-heading > div:last-child > p { margin: 0 0 23px; color: #c9dee1; font-size: 14px; }
 .gallery-controls { display: flex; gap: 9px; }.gallery-controls button { width: 44px; height: 44px; border: 1px solid rgba(230,255,249,.52); background: transparent; color: #fff; cursor: pointer; font-size: 18px; transition: .25s ease; }.gallery-controls button:hover { border-color: #95e667; background: #95e667; color: #073044; }
