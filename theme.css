@@ -761,6 +761,15 @@ body.dark-theme .journey { background: #062b36; color: #eff8f3; }.dark-theme .jo
 
 /* Gallery */
 .gallery { padding: 110px 5.5vw 96px; overflow: hidden; background: #073044; color: #f5fbf8; }
+.ongoing-projects { padding: 90px 9vw; background: var(--cream); color: var(--ink); }
+.ongoing-heading, .ongoing-grid { max-width: 1240px; margin: 0 auto; }
+.ongoing-heading { margin-bottom: 36px; }.ongoing-heading h2 { font-size: clamp(36px,4vw,60px); }
+.ongoing-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; align-items: stretch; }
+.ongoing-project { padding: clamp(24px,3vw,38px); border: 1px solid var(--line); border-top: 3px solid #12a56b; background: var(--pale); min-width: 0; }
+.ongoing-project.pmc-project { border-top-color: #1687b5; }.ongoing-project h3 { font-size: clamp(25px,2.4vw,34px); letter-spacing: -1.3px; line-height: 1.15; }
+.ongoing-location { margin: 10px 0 0; color: var(--blue); font-weight: 700; font-size: 13px; }.ongoing-tagline { font-weight: 600; }.ongoing-project > p:not(.eyebrow):not(.ongoing-location) { line-height: 1.65; font-size: 14px; }
+.ongoing-project dl { margin: 25px 0; border-top: 1px solid var(--line); }.ongoing-project dl div { display: grid; grid-template-columns: 110px minmax(0,1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 12px; }.ongoing-project dt { font-weight: 700; }.ongoing-project dd { margin: 0; line-height: 1.5; }
+@media (max-width: 760px) { .ongoing-projects { padding: 70px 7vw; }.ongoing-grid { grid-template-columns: 1fr; }.ongoing-project dl div { grid-template-columns: 90px minmax(0,1fr); } }
 .gallery-heading { display: grid; grid-template-columns: 1fr minmax(260px, 360px); gap: 70px; align-items: end; max-width: 1240px; margin: 0 auto 42px; }
 .gallery-heading h2 { font-size: clamp(38px, 4vw, 60px); }.gallery-heading h2 em { color: #8ce1ff; }.gallery-heading > div:last-child > p { margin: 0 0 23px; color: #c9dee1; font-size: 14px; }
 .gallery-controls { display: flex; gap: 9px; }.gallery-controls button { width: 44px; height: 44px; border: 1px solid rgba(230,255,249,.52); background: transparent; color: #fff; cursor: pointer; font-size: 18px; transition: .25s ease; }.gallery-controls button:hover { border-color: #95e667; background: #95e667; color: #073044; }
