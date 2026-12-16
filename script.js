@@ -36,9 +36,15 @@ const applyTheme = (theme) => {
 const savedTheme = localStorage.getItem('eneric-theme');
 applyTheme(savedTheme || (systemTheme.matches ? 'dark' : 'light'));
 themeToggle?.addEventListener('click', () => {
+  themeToggle.classList.remove('is-pulled');
+  void themeToggle.offsetWidth;
+  themeToggle.classList.add('is-pulled');
   const nextTheme = document.body.classList.contains('dark-theme') ? 'light' : 'dark';
   applyTheme(nextTheme);
   localStorage.setItem('eneric-theme', nextTheme);
+});
+themeToggle?.addEventListener('animationend', (event) => {
+  if (event.animationName === 'pull-cord-down') themeToggle.classList.remove('is-pulled');
 });
 systemTheme.addEventListener?.('change', (event) => {
   if (!localStorage.getItem('eneric-theme')) applyTheme(event.matches ? 'dark' : 'light');

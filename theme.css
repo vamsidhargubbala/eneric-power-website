@@ -32,10 +32,18 @@ footer .brand img { width: 130px; }
 .font-option:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
 .theme-toggle { width: 30px; height: 30px; padding: 0; border: 1px solid rgba(255,255,255,.55); color: #fff; background: transparent; font-size: 16px; cursor: pointer; }
 .theme-toggle:hover { color: var(--lime); border-color: var(--lime); }
-.site-header .theme-toggle { position: relative; flex: 0 0 32px; width: 32px; height: 32px; border: 1px solid rgba(220,235,230,.48); border-radius: 6px; background: rgba(22,38,39,.35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: inset 0 1px 2px #ffffff33, 0 2px 4px #0005; }
-.site-header .theme-toggle::before { content: ''; position: absolute; width: 18px; height: 18px; top: 6px; left: 6px; border-radius: 50%; background: radial-gradient(circle at 38% 30%,rgba(100,108,103,.8),rgba(12,16,16,.85) 68%); box-shadow: 0 1px 3px #000a; }
-.site-header .theme-toggle span { position: absolute; z-index: 1; width: 6px; height: 12px; left: 12px; top: 8px; border-radius: 7px; border: 1px solid #101111; background: linear-gradient(90deg,#111,#767c76 46%,#0a0b0b); box-shadow: 1px 2px 3px #000c; transform-origin: 50% 75%; transform: rotate(-38deg); transition: transform .25s ease; }
-body.dark-theme .site-header .theme-toggle span { transform: rotate(38deg); }
+.site-header .theme-toggle { position: relative; flex: 0 0 38px; width: 38px; height: 42px; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; cursor: pointer; }
+.site-header .theme-toggle::before { content: ''; position: absolute; top: 3px; left: 12px; width: 14px; height: 8px; border: 1px solid rgba(245,250,246,.65); border-radius: 50% 50% 3px 3px; background: linear-gradient(#b9c3bd,#5e6b65); box-shadow: 0 2px 3px #0006; }
+.site-header .theme-toggle span { position: absolute; top: 10px; left: 18px; width: 2px; height: 21px; border: 0; border-radius: 1px; background: #e5ece5; box-shadow: 0 1px 2px #0009; transform: none; transform-origin: top center; }
+.site-header .theme-toggle span::after { content: ''; position: absolute; left: -3px; bottom: -4px; width: 8px; height: 8px; border-radius: 50%; background: #e5ece5; box-shadow: 0 1px 3px #0009; }
+body.dark-theme .site-header .theme-toggle span { transform: none; }
+.site-header .theme-toggle:active span { transform: scaleY(1.28); }
+@media (prefers-reduced-motion: no-preference) {
+  .site-header .theme-toggle span { animation: pull-cord-swing 4s ease-in-out infinite; }
+  .site-header .theme-toggle:active span, .site-header .theme-toggle.is-pulled span { animation: pull-cord-down .55s ease-out; }
+  @keyframes pull-cord-swing { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+  @keyframes pull-cord-down { 0% { transform: rotate(0) scaleY(1); } 35% { transform: rotate(0) scaleY(1.32); } 65% { transform: rotate(5deg) scaleY(.96); } 100% { transform: rotate(0) scaleY(1); } }
+}
 .site-header .theme-toggle:focus-visible { outline: 2px solid #41bde8; outline-offset: 3px; }
 
 .button-primary { background: var(--green); color: #fff; }
