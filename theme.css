@@ -761,6 +761,10 @@ body.dark-theme .journey { background: #062b36; color: #eff8f3; }.dark-theme .jo
 
 /* Gallery */
 .gallery { padding: 110px 5.5vw 96px; overflow: hidden; background: #073044; color: #f5fbf8; }
+.contact-details .contact-map { display: block; max-width: 440px; margin-top: 25px; padding: 0 0 12px; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 500; line-height: 1.6; letter-spacing: 0; }
+.contact-details .contact-map span { float: none; margin-left: 5px; }
+.contact-details .contact-map small { display: block; margin-top: 6px; color: #4a9130; font-size: 11px; font-weight: 700; }
+body.dark-theme .contact-details .contact-map small { color: #a6e979; }
 .ongoing-projects { padding: 90px 9vw; background: var(--cream); color: var(--ink); }
 .ongoing-heading, .ongoing-grid { max-width: 1240px; margin: 0 auto; }
 .ongoing-heading { margin-bottom: 36px; }.ongoing-heading h2 { font-size: clamp(36px,4vw,60px); }
