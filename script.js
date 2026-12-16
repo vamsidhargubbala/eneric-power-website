@@ -30,7 +30,8 @@ const applyTheme = (theme) => {
   const isDark = theme === 'dark';
   document.body.classList.toggle('dark-theme', isDark);
   themeToggle?.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
-  if (themeToggle) themeToggle.querySelector('span').textContent = isDark ? '☀' : '☾';
+  themeToggle?.setAttribute('aria-pressed', String(isDark));
+  themeToggle?.setAttribute('title', isDark ? 'Switch to light theme' : 'Switch to dark theme');
 };
 const savedTheme = localStorage.getItem('eneric-theme');
 applyTheme(savedTheme || (systemTheme.matches ? 'dark' : 'light'));
