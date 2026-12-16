@@ -2,13 +2,13 @@
   const section = document.querySelector('.journey-cinema');
   if (!section) return;
   const milestones = [
-    {year:'2022',division:'Company',title:'Where it all began',copy:'Eneric began as a partnership firm, bringing experienced professionals together with a vision for India’s energy infrastructure.'},
-    {year:'2024',division:'Green Energy',green:true,title:'First major renewable project',copy:'Eneric received its first major renewable-energy project from MEIL.'},
-    {year:'FY 24–25',division:'Company',title:'A ₹5 crore milestone',copy:'Eneric achieved ₹5 crore turnover in FY 2024–25.'},
-    {year:'2025',division:'Green Energy',green:true,title:'Second major renewable project',copy:'Eneric received its second major renewable project from Arvensis Energy.'},
-    {year:'FY 25–26',division:'Company',title:'₹10 crore. 100% growth.',copy:'Eneric reached ₹10 crore turnover in FY 2025–26, achieving 100% year-on-year growth.'},
-    {year:'2026',division:'Company',title:'A stronger foundation',copy:'Eneric restructured from a partnership firm into Eneric Power Private Limited.'},
-    {year:'2026',division:'Company',title:'Two focused energy divisions',copy:'Execution was organised into Green Energy for renewable projects and Blue Energy for evacuation and power infrastructure.'},
+    {year:'2022',division:'Incorporation',title:'Where it all began',copy:'Eneric began as a partnership firm, bringing experienced professionals together with a vision for India’s energy infrastructure.'},
+    {year:'2024',division:'Achievement · Green Energy',green:true,title:'First major renewable project',copy:'Eneric received its first major renewable-energy project from MEIL.'},
+    {year:'FY 24–25',division:'Growth milestone',title:'A ₹5 crore milestone',copy:'Eneric achieved ₹5 crore turnover in FY 2024–25.'},
+    {year:'2025',division:'Achievement · Green Energy',green:true,title:'Second major renewable project',copy:'Eneric received its second major renewable project from Arvensis Energy.'},
+    {year:'FY 25–26',division:'Growth milestone',title:'₹10 crore. 100% growth.',copy:'Eneric reached ₹10 crore turnover in FY 2025–26, achieving 100% year-on-year growth.'},
+    {year:'2026',division:'Company restructuring',title:'A stronger foundation',copy:'Eneric restructured from a partnership firm into Eneric Power Private Limited.'},
+    {year:'2026',division:'Divisional restructuring',title:'Two focused energy divisions',copy:'Execution was organised into Green Energy for renewable projects and Blue Energy for evacuation and power infrastructure.'},
     {year:'2026',division:'Blue Energy',ongoing:true,title:'A landmark transmission project',copy:'Eneric is executing a 400 kV transmission line of approximately 56 km in Solapur, Maharashtra, as execution partner to Arvensis Energy.'},
     {year:'Ongoing',division:'Green Energy',green:true,ongoing:true,title:'200 MW FDRE solar project',copy:'Eneric is an execution partner to Tata Power Renewable Energy Limited on its 200 MW project in Kurnool, Andhra Pradesh, under a blanket order.'},
     {year:'Ongoing',division:'Project Management',ongoing:true,title:'132 kV transmission line stringing',copy:'Eneric provides project management services to Arvensis Energy for the NERES-XXIII second-circuit stringing project in Arunachal Pradesh.'}
