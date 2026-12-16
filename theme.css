@@ -32,9 +32,10 @@ footer .brand img { width: 130px; }
 .font-option:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
 .theme-toggle { width: 30px; height: 30px; padding: 0; border: 1px solid rgba(255,255,255,.55); color: #fff; background: transparent; font-size: 16px; cursor: pointer; }
 .theme-toggle:hover { color: var(--lime); border-color: var(--lime); }
-.site-header .theme-toggle { position: relative; flex: 0 0 38px; width: 38px; height: 38px; border: 2px solid #c9d0ce; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f8faf6, #b4bfbb); box-shadow: inset 0 1px 3px #ffffffaa, 0 2px 5px #0006; }
-.site-header .theme-toggle span { position: absolute; width: 9px; height: 22px; left: 13px; top: 6px; border-radius: 7px; background: linear-gradient(90deg,#6e7979,#f5f7f4 48%,#8b9691); border: 1px solid #77817b; box-shadow: 1px 2px 3px #0006; transform: rotate(-32deg); transition: transform .25s ease; }
-body.dark-theme .site-header .theme-toggle span { transform: rotate(32deg); }
+.site-header .theme-toggle { position: relative; flex: 0 0 40px; width: 40px; height: 40px; border: 2px solid #302e2b; border-radius: 7px; background: linear-gradient(145deg,#686764,#292928 75%); box-shadow: inset 1px 1px 3px #ffffff33, inset -1px -2px 4px #0009, 0 2px 4px #0007; }
+.site-header .theme-toggle::before { content: ''; position: absolute; width: 22px; height: 22px; top: 7px; left: 7px; border-radius: 50%; background: radial-gradient(circle at 38% 30%,#5a5b58,#101111 68%); box-shadow: 0 1px 3px #000c; }
+.site-header .theme-toggle span { position: absolute; z-index: 1; width: 8px; height: 15px; left: 15px; top: 10px; border-radius: 7px; border: 1px solid #101111; background: linear-gradient(90deg,#111,#585b58 46%,#0a0b0b); box-shadow: 1px 2px 3px #000c; transform-origin: 50% 75%; transform: rotate(-38deg); transition: transform .25s ease; }
+body.dark-theme .site-header .theme-toggle span { transform: rotate(38deg); }
 .site-header .theme-toggle:focus-visible { outline: 2px solid #41bde8; outline-offset: 3px; }
 
 .button-primary { background: var(--green); color: #fff; }
