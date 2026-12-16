@@ -19,4 +19,17 @@
   function show(i){index=Math.max(0,Math.min(milestones.length-1,i));const m=milestones[index];section.classList.toggle('green',!!m.green);section.querySelector('.jc-category').textContent=m.division;section.querySelector('.jc-year').textContent=m.year;section.querySelector('.jc-title').textContent=m.title;section.querySelector('.jc-copy').textContent=m.copy;section.querySelector('.jc-badge').hidden=!m.ongoing;section.querySelector('.jc-counter').textContent=`${String(index+1).padStart(2,'0')} / ${milestones.length}`;previous.disabled=index===0;next.disabled=index===milestones.length-1;nodes.querySelectorAll('button').forEach((button,n)=>button.setAttribute('aria-pressed',String(n===index)));content.style.animation='none';void content.offsetWidth;content.style.animation='';}
   previous.addEventListener('click',()=>show(index-1));next.addEventListener('click',()=>show(index+1));section.addEventListener('keydown',event=>{if(event.key==='ArrowRight'){event.preventDefault();show(index+1)}if(event.key==='ArrowLeft'){event.preventDefault();show(index-1)}});
   let start;section.addEventListener('touchstart',event=>{start={x:event.changedTouches[0].clientX,y:event.changedTouches[0].clientY}},{passive:true});section.addEventListener('touchend',event=>{if(!start)return;const dx=event.changedTouches[0].clientX-start.x,dy=event.changedTouches[0].clientY-start.y;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy))show(index+(dx<0?1:-1));start=null},{passive:true});show(0);
+  const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false, hovering = false, timer;
+  const stop = () => { window.clearInterval(timer); timer = undefined; };
+  const startCycle = () => { stop(); if (visible && !hovering && !section.contains(document.activeElement) && !document.hidden && !motionPreference.matches) timer = window.setInterval(() => show((index + 1) % milestones.length), 7000); };
+  section.addEventListener('mouseenter', () => { hovering = true; stop(); });
+  section.addEventListener('mouseleave', () => { hovering = false; startCycle(); });
+  section.addEventListener('focusin', stop);
+  section.addEventListener('focusout', () => window.setTimeout(startCycle, 0));
+  section.addEventListener('click', startCycle);
+  document.addEventListener('visibilitychange', startCycle);
+  motionPreference.addEventListener?.('change', startCycle);
+  if ('IntersectionObserver' in window) new IntersectionObserver(entries => { visible = entries[0].isIntersecting; startCycle(); }, {threshold: .15}).observe(section);
+  else { visible = true; startCycle(); }
 })();
